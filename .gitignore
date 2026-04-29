@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+build/
+dist/
+
+# Uploads (user-uploaded files)
+yewtoob/backend/uploads/videos/*
+yewtoob/backend/uploads/thumbnails/*
+!yewtoob/backend/uploads/videos/.gitkeep
+!yewtoob/backend/uploads/thumbnails/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Package lock (optional - keep package-lock.json)
